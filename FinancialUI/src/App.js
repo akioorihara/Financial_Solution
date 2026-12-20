@@ -83,6 +83,7 @@ export default function Game() {
     setXIsNext(!xIsNext);
   }
 
+  /// Jump to a specific move in the game history
   function jumpTo(nextMove) {
     // TODO
   }
