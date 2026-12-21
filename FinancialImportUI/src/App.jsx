@@ -1,5 +1,6 @@
 import './App.css'
 import { Button } from '@mui/material'
+import ButtonUsage from './components/ButtonUsage'
 
 function App() {
 
@@ -11,6 +12,7 @@ function App() {
         Upload Financial File
       </Button>
 
+      <ButtonUsage />
       
     </>
   )
