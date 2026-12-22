@@ -1,6 +1,7 @@
-import Navbar from '../components/Navbar';
-import SummaryCard from '../components/SummaryCard';
-import './Dashboard.css';
+import Navbar from "../components/Navbar";
+import SummaryCard from "../components/SummaryCard";
+import ImportButton from "../components/ImportButton";
+import "./Dashboard.css";
 
 function Dashboard() {
   return (
@@ -12,6 +13,10 @@ function Dashboard() {
           <h1>Welcome to the Import Dashboard</h1>
           <p>Streamline your financial data imports and validation.</p>
         </header>
+
+        <div className="import-section">
+          <ImportButton />
+        </div>
 
         <section className="summary-grid">
           <SummaryCard title="Total Imports" value={205} color="#2563eb" />

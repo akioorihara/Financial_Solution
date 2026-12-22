@@ -21,3 +21,13 @@
     grid-template-columns: 1fr;
   }
 }
+
+.dashboard-heading {
+  text-align: center;
+}
+
+.import-section {
+  text-align: center;
+  margin-top: 32px;
+  margin-bottom: 32px;  
+}
