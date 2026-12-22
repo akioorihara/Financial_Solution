@@ -1,5 +1,5 @@
 import './App.css'
-import { Button } from '@mui/material'
+// import { Button } from '@mui/material'
 import Navbar from './components/Navbar'
 
 function App() {
@@ -8,13 +8,13 @@ function App() {
     <>
       <Navbar />
 
-      <h1>Financial Import Hub</h1>
+      <main>
+        <h1>Welcome to the Import Dashboard</h1>
 
-      <Button variant="contained">
-        Upload Financial File
-      </Button>
-
-      
+        {/* <Button variant="contained"> */}
+          {/* Upload Financial File */}
+        {/* </Button> */}
+      </main>
     </>
   )
 }

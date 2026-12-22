@@ -1,36 +1,36 @@
 import {
-    AppBar,
-    Toolbar,
-    Typography,
-    Button,
-    Box
+  AppBar,
+  Toolbar,
+  Typography,
+  Button,
+  Box
 } from '@mui/material';
 
+import './Navbar.css';
+
 function Navbar() {
+  return (
+    <AppBar position="static" className="navbar" elevation={0}>
+      <Toolbar className="navbar-toolbar">
 
-    return (
-        <AppBar position="static" color="inherit" elevation={0}>
-            <Toolbar>
+        <Typography className="navbar-logo">
+          Financial Hub
+        </Typography>
 
-                <Typography variant="h6" fontWeight="bold">
-                    Financial Hub
-                </Typography>
+        <Button className="navbar-link">Home</Button>
+        <Button className="navbar-link">New Import</Button>
+        <Button className="navbar-link">Column Sets</Button>
+        <Button className="navbar-link">Admin</Button>
 
-                <Button color="inherit">Home</Button>
-                <Button color="inherit">New Import</Button>
-                <Button color="inherit">Column Sets</Button>
-                <Button color="inherit">Column Definition</Button>
-                <Button color="inherit">Admin Panel</Button>
+        <Box sx={{ flexGrow: 1 }} />
 
-                <Box sx={{ flexGrow: 1 }} />
+        <Typography className="navbar-user">
+          John Smith
+        </Typography>
 
-                <Typography variant="body2">
-                    John Smith
-                </Typography>
-
-            </Toolbar>
-        </AppBar>
-    );
+      </Toolbar>
+    </AppBar>
+  );
 }
 
 export default Navbar;

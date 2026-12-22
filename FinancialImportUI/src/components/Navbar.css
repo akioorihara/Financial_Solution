@@ -1,0 +1,35 @@
+.navbar.MuiAppBar-root {
+  background-color: #080808;
+  color: #f5f5f5;
+  border-bottom: 1px solid #252525;
+}
+
+.navbar-toolbar.MuiToolbar-root {
+  gap: 8px;
+  padding: 0 24px;
+}
+
+.navbar-logo.MuiTypography-root {
+  font-size: 22px;
+  font-weight: 700;
+  color: #ffffff;
+  margin-right: 12px;
+}
+
+.navbar-link.MuiButton-root {
+  color: #bdbdbd;
+  text-transform: none;
+  font-size: 16px;
+  font-weight: 400;
+  border-radius: 8px;
+}
+
+.navbar-link.MuiButton-root:hover {
+  background-color: #222222;
+  color: #ffffff;
+}
+
+.navbar-user.MuiTypography-root {
+  color: #bdbdbd;
+  font-size: 14px;
+}
