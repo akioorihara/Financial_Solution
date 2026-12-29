@@ -2,7 +2,7 @@ export async function uploadFile(file) {
   const formData = new FormData();
   formData.append("file", file);
 
-  const response = await fetch("/api/upload", {
+  const response = await fetch("/api/File", {
     method: "POST",
     body: formData,
   });
